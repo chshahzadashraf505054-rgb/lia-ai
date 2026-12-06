@@ -1,0 +1,5 @@
+<resources>
+    <string name="accessibility_service_description">Allows Lia AI (direct edition) to read on-screen UI elements and perform taps, text entry, and scrolling when you explicitly ask for hands-free control.</string>
+    <string name="notification_listener_label">Lia AI WhatsApp Unread Reader</string>
+    <string name="share_to_lia_label">Share to Lia AI</string>
+</resources>
